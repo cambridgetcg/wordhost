@@ -1,5 +1,7 @@
 # wordhost
 
+> **A finished experiment.** Archived in December 2026.
+
 > The internet, rewritten in words and their meanings.
 
 Not URLs. Not DNS. Not HTTP. Words.
